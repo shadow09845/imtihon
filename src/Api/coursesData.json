@@ -1,0 +1,18 @@
+[
+  {
+    "id": 101,
+    "category": "Web dasturlash",
+    "price": "750 000K",
+    "duration": "12 month",
+    "startDate": "12.02.2025",
+    "teacher": "Hamidulloh" 
+  },
+  {
+    "id": 102,
+    "category": "Kiber xavfsizlik",
+    "price": "1 000 000",
+    "duration": "8 month",
+    "startDate": "11.21.2025",
+    "teacher": "Axrorbek"
+  }
+]

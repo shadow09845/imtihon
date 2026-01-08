@@ -1,0 +1,63 @@
+/* src/pages/Students.css */
+/* Students va Course sahifalari uchun umumiy uslublar */
+
+.list-container {
+    margin-top: 20px;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.list-title {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.add-new-button {
+    padding: 10px 20px;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.add-new-button:hover {
+    background-color: #e0ac00;
+}
+
+/* Jadval Sarlavhalari */
+.list-table-header {
+    display: grid;
+    padding: 15px 10px;
+    border-bottom: 2px solid #ddd;
+    font-weight: bold;
+    background-color: white; /* #eee o'rniga white */
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.student-table-header {
+    grid-template-columns: 2fr 2fr 1.5fr 2fr 1.5fr 80px;
+}
+
+.course-table-header {
+    grid-template-columns: 2fr 1.5fr 1fr 1.5fr 1.5fr 80px;
+}
+
+.list-table-body {
+    background-color: white;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    margin-top: 1px; /* Shadow orasi uchun */
+}
+
+.actions-header {
+    text-align: center;
+}

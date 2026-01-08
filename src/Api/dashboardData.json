@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "data": {
+    "studentsCount": 2,
+    "courseCount": 2,
+    "totalPayments": "556,000",
+    "usersCount": 1,
+    "userInfo": {
+      "name": "Karthi Madesh",
+      "role": "Admin",
+      "photo": "https://i.ibb.co/L5Qy7S8/karthi.jpg" 
+    }
+  }
+}

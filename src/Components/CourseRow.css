@@ -1,0 +1,20 @@
+/* src/components/CourseRow.css */
+.course-row {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1.5fr 1.5fr 80px; /* Jadval sarlavhasiga moslash */
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee;
+    align-items: center;
+    background-color: white;
+}
+
+.course-row:hover {
+    background-color: #fcfcfc;
+}
+
+.course-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+/* action-button uslublari StudentRow.css da berilgan */

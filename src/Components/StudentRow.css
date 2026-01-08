@@ -1,0 +1,49 @@
+/* src/components/StudentRow.css */
+.student-row {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1.5fr 2fr 1.5fr 80px; /* Jadval sarlavhasiga moslash */
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee;
+    align-items: center;
+    background-color: white;
+}
+
+.student-row:hover {
+    background-color: #fcfcfc;
+}
+
+.student-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.student-photo {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.student-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.action-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+    transition: color 0.2s;
+}
+
+.action-button.edit:hover {
+    color: #ffc107;
+}
+
+.action-button.delete:hover {
+    color: #d0021b;
+}

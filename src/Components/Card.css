@@ -1,0 +1,38 @@
+/* src/components/Card.css */
+.card-container {
+    flex: 1;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    min-width: 200px;
+    transition: transform 0.2s;
+}
+
+.card-container:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-title {
+    margin: 0;
+    font-weight: 500;
+    color: #333;
+    font-size: 16px;
+}
+
+.card-icon {
+    font-size: 28px;
+    /* iconColor style orqali Card.js da beriladi */
+}
+
+.card-count {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 10px 0 0 0;
+    color: #333;
+}

@@ -1,0 +1,12 @@
+* {
+    box-sizing: border-box; /* Eng muhimi: Bu uslub padding/border o'lchamga ta'sir qilishini oldini oladi */
+    margin: 0;
+    padding: 0;
+}
+
+/* Html va Body uslublari */
+html, body, #root {
+    height: 100%; /* Ilovani to'liq ekranga yoyish uchun */
+    width: 100%;
+    font-family: sans-serif; /* Shriftni belgilang */
+}

@@ -1,0 +1,54 @@
+/* src/components/Navbar.css */
+.navbar-container {
+    display: flex;
+    justify-content: flex-end; /* Rasmdagi kabi */
+    align-items: center;
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.navbar-search {
+    display: flex;
+    align-items: center;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-right: 20px;
+}
+
+.search-input {
+    border: none;
+    padding: 8px 15px;
+    font-size: 15px;
+    outline: none;
+    width: 200px;
+}
+
+.search-button {
+    background-color: transparent;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #999;
+}
+
+.navbar-icons {
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+    color: #666;
+}
+
+.icon {
+    cursor: pointer;
+    padding: 5px;
+    transition: color 0.2s;
+}
+
+.icon:hover {
+    color: #ffc107;
+}
